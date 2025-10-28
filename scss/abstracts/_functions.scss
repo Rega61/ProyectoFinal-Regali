@@ -1,0 +1,9 @@
+// Función para aclarar un color
+@function lighten($color, $amount) {
+  @return mix(white, $color, $amount);
+}
+
+// Función para oscurecer un color
+@function darken($color, $amount) {
+  @return mix(black, $color, $amount);
+}

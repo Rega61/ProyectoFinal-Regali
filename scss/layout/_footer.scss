@@ -1,0 +1,21 @@
+.footer {
+  background: $secondary-color;
+  color: $white;
+  text-align: center;
+  padding: $spacing-unit;
+  margin-top: 2rem;
+
+  p {
+    margin-bottom: 0.5rem;
+  }
+
+  nav {
+    a {
+      color: $white;
+      margin: 0 0.5rem;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

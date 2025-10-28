@@ -1,0 +1,42 @@
+.navbar {
+  background: $primary-color;
+  color: $white;
+  padding: $spacing-unit;
+  @include flex-center;
+  justify-content: space-between;
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    a {
+      color: $white;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: $spacing-unit;
+
+    a {
+      color: $white;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__cart {
+    background: $accent-color;
+    color: $white;
+    padding: 0.5rem;
+    border-radius: $border-radius;
+  }
+
+  @include responsive($breakpoint-tablet) {
+    &__menu {
+      gap: 2rem;
+    }
+  }
+}

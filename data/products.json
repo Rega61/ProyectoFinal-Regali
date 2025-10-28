@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "nombre": "iPhone 11 64GB",
+      "precio": 350000,
+      "categoria": "usado",
+      "descripcion": "Pantalla Liquid Retina HD de 6.1 pulgadas. Cámara dual de 12MP.",
+      "imagen": "assets/as/img/iphone11.jpg",
+      "stock": 5
+    },
+    {
+      "id": 2,
+      "nombre": "iPhone 12 128GB",
+      "precio": 420000,
+      "categoria": "usado",
+      "descripcion": "Pantalla OLED Super Retina XDR. Chip A14 Bionic.",
+      "imagen": "assets/img/iphone12.jpg",
+      "stock": 3
+    },
+    {
+      "id": 3,
+      "nombre": "iPhone 13 128GB",
+      "precio": 520000,
+      "categoria": "nuevo",
+      "descripcion": "Gran rendimiento y batería. Doble cámara con modo retrato.",
+      "imagen": "assets/img/iphone13.jpg",
+      "stock": 4
+    },
+    {
+      "id": 4,
+      "nombre": "iPhone 14 Pro 256GB",
+      "precio": 850000,
+      "categoria": "nuevo",
+      "descripcion": "Dynamic Island, cámara de 48MP y chip A16 Bionic.",
+      "imagen": "assets/img/iphone14pro.jpeg",
+      "stock": 2
+    },
+    {
+      "id": 5,
+      "nombre": "iPhone SE (2022)",
+      "precio": 300000,
+      "categoria": "nuevo",
+      "descripcion": "Compacto, potente y con chip A15 Bionic. Ideal para uso diario.",
+      "imagen": "assets/img/iphonese.jpg",
+      "stock": 6
+    }
+  ]
+}

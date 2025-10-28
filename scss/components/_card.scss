@@ -1,0 +1,55 @@
+.product-card {
+  background: $white;
+  border: 1px solid lighten($secondary-color, 20%);
+  border-radius: $border-radius;
+  padding: $spacing-unit;
+  margin: $spacing-unit 0;
+  box-shadow: $box-shadow;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .product-title {
+    font-size: 1.2rem;
+    color: $primary-color;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-price {
+    font-weight: bold;
+    color: $accent-color;
+  }
+
+  .product-description {
+    font-size: 0.9rem;
+    color: $text-color;
+    margin-bottom: 1rem;
+  }
+
+  .btn-add-cart {
+    @extend .btn;
+    @extend .btn-primary;
+    width: 100%;
+  }
+
+  @include responsive($breakpoint-tablet) {
+    display: inline-block;
+    width: calc(50% - $spacing-unit);
+    margin: $spacing-unit / 2;
+  }
+
+  @include responsive($breakpoint-desktop) {
+    width: calc(33.333% - $spacing-unit);
+  }
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: $border-radius;
+  margin-bottom: 1rem;
+}
